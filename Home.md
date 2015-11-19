@@ -8,4 +8,4 @@
 
 多分[こっち](http://demos.jquerymobile.com/1.4.5/)が最新
 
-[jquery sunnipet](http://www.nxworld.net/tips/jquery-snippets.html)
+[jquery sunippet](http://www.nxworld.net/tips/jquery-snippets.html)
