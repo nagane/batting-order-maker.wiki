@@ -9,3 +9,7 @@
 多分[こっち](http://demos.jquerymobile.com/1.4.5/)が最新
 
 [jquery sunippet](http://www.nxworld.net/tips/jquery-snippets.html)
+
+## めっちゃ参考にしたwebページ達
+
+http://hamevans.blogspot.jp/2015/05/jquery.html
