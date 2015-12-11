@@ -14,3 +14,7 @@
 
 http://hamevans.blogspot.jp/2015/05/jquery.html
 http://d.hatena.ne.jp/yamamucho/20090817/1250516677
+
+## 命名に迷ったらここを見る
+
+https://ja.wikipedia.org/wiki/%E9%87%8E%E7%90%83%E7%94%A8%E8%AA%9E%E4%B8%80%E8%A6%A7
